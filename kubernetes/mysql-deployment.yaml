@@ -1,4 +1,4 @@
-apiversion: apps/v1
+apiVersion: apps/v1
 kind: Deployment
 metadata: 
   name: mysql
@@ -31,5 +31,5 @@ spec:
             mountpath: /var/lib/mysql
     volumes: 
       - name: mysql-storage
-        persistentVolumeClaim:
+        PersistentVolumeClaim:
           claimName: mysql-pvc
