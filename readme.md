@@ -9,7 +9,7 @@ minikube image load employee-app:v1
 
 kubectl apply -f kubernetes/namespace.yaml
 
-kubectl apply -f kubernetes/secrets.yaml
+kubectl apply -f kubernetes/secret.yaml
 
 
 kubectl apply -f kubernetes/mysql-pvc.yaml
