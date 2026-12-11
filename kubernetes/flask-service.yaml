@@ -9,7 +9,8 @@ spec:
   selector:
     app: employee-app
   ports: 
-    - ports: 80
+    - port: 80
       targetPort: 5000
-      NodePort: 30001
+      nodePort: 30001
+      protocol: TCP
   type: NodePort

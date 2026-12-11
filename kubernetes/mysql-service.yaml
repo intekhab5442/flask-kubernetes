@@ -1,7 +1,7 @@
 apiVersion: v1
-kind: Sevice
+kind: Service
 metadata: 
-  name: mysql-Sevice
+  name: mysql-service
   namespace: employee-project
 spec:
   selector:
